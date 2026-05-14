@@ -1,0 +1,104 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #50589C;
+}
+
+.container{
+    background-color: #3C467B;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 6px 20px #6E8CFB;
+    width: 100%;
+    max-width: 400px;
+}
+
+.loginform h2{
+    text-align: center;
+    margin-bottom: 30px;
+    color: #080616;
+}
+
+.input{
+    margin-bottom: 20px;
+}
+
+.input label{
+    display: block;
+    margin-bottom: 10px;
+    color: #080616;
+    font-size: 15px;
+}
+
+.input input{
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #50589C;
+    border-radius: 5px;
+    font-size: 15px;
+    transition: border-color 0.3s ease;
+}
+
+.input input:focus{
+    border-color: #6E8CFB;
+    outline: none;
+}
+
+.input input.error{
+    border-color: #FF0000;
+    background-color: #1A1953;
+}
+
+.errortext{
+    color: #FF0000;
+    font-size: 15px;
+    margin-top: 5px;
+    display: block;
+    min-height: 15px;
+}
+
+.submitBtn{
+    width: 100%;
+    padding: 10px;
+    background-color: #6E8CFB;
+    color: #1A1953;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    margin-top: 10px;
+}
+
+.submitBtn:hover{
+    background-color: #50589C;
+}
+
+.submitBtn:active{
+    transform: scale(0.98);
+}
+
+.formMessage{
+    margin-top: 20px;
+    text-align: center;
+    font-size: 15px;
+    padding: 10px;
+    border-radius: 5px;
+    display: none;
+}
+
+.formMessage.success{
+    display:block;
+    background-color: #1A1953;
+    color: #6E8CFB;
+    border: 1px solid #3C467B;
+}
